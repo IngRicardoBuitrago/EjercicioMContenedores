@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "A+YFKBqfe6w=",
+  "dgSpecHash": "W0STIzptsJ0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\mibuitrago\\source\\repos\\EjercicioM\\EjercicioM\\EjercicioM.csproj",
+  "projectFilePath": "C:\\Users\\mibuitrago\\source\\repos\\EjercicioContenedor\\EjercicioM\\EjercicioM.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\mibuitrago\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\mibuitrago\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

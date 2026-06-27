@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\mibuitrago\\source\\repos\\EjercicioM\\EjercicioM\\EjercicioM.csproj": {}
+    "C:\\Users\\mibuitrago\\source\\repos\\EjercicioContenedor\\EjercicioM\\EjercicioM.csproj": {}
   },
   "projects": {
-    "C:\\Users\\mibuitrago\\source\\repos\\EjercicioM\\EjercicioM\\EjercicioM.csproj": {
+    "C:\\Users\\mibuitrago\\source\\repos\\EjercicioContenedor\\EjercicioM\\EjercicioM.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\mibuitrago\\source\\repos\\EjercicioM\\EjercicioM\\EjercicioM.csproj",
+        "projectUniqueName": "C:\\Users\\mibuitrago\\source\\repos\\EjercicioContenedor\\EjercicioM\\EjercicioM.csproj",
         "projectName": "EjercicioM",
-        "projectPath": "C:\\Users\\mibuitrago\\source\\repos\\EjercicioM\\EjercicioM\\EjercicioM.csproj",
+        "projectPath": "C:\\Users\\mibuitrago\\source\\repos\\EjercicioContenedor\\EjercicioM\\EjercicioM.csproj",
         "packagesPath": "C:\\Users\\mibuitrago\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\mibuitrago\\source\\repos\\EjercicioM\\EjercicioM\\obj\\",
+        "outputPath": "C:\\Users\\mibuitrago\\source\\repos\\EjercicioContenedor\\EjercicioM\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
